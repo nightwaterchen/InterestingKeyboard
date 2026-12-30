@@ -1,0 +1,3061 @@
+{
+	"full_104": [
+		{
+			"group": "esc",
+			"h": 1.0,
+			"id": "Esc",
+			"legend": "Esc",
+			"w": 1.0,
+			"x": 0.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F1",
+			"legend": "F1",
+			"w": 1.0,
+			"x": 1.5,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F2",
+			"legend": "F2",
+			"w": 1.0,
+			"x": 2.5,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F3",
+			"legend": "F3",
+			"w": 1.0,
+			"x": 3.5,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F4",
+			"legend": "F4",
+			"w": 1.0,
+			"x": 4.5,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F5",
+			"legend": "F5",
+			"w": 1.0,
+			"x": 6.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F6",
+			"legend": "F6",
+			"w": 1.0,
+			"x": 7.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F7",
+			"legend": "F7",
+			"w": 1.0,
+			"x": 8.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F8",
+			"legend": "F8",
+			"w": 1.0,
+			"x": 9.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F9",
+			"legend": "F9",
+			"w": 1.0,
+			"x": 10.5,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F10",
+			"legend": "F10",
+			"w": 1.0,
+			"x": 11.5,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F11",
+			"legend": "F11",
+			"w": 1.0,
+			"x": 12.5,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F12",
+			"legend": "F12",
+			"w": 1.0,
+			"x": 13.5,
+			"y": 0.0
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "Prt",
+			"legend": "Prt",
+			"w": 1.0,
+			"x": 15.05,
+			"y": 0.0
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "Scr",
+			"legend": "Scr",
+			"w": 1.0,
+			"x": 16.1,
+			"y": 0.0
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "Pause",
+			"legend": "Pause",
+			"w": 1.0,
+			"x": 17.15,
+			"y": 0.0
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Backquote",
+			"legend": "·",
+			"w": 1.0,
+			"x": 0.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "1",
+			"legend": "1",
+			"w": 1.0,
+			"x": 1.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "2",
+			"legend": "2",
+			"w": 1.0,
+			"x": 2.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "3",
+			"legend": "3",
+			"w": 1.0,
+			"x": 3.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "4",
+			"legend": "4",
+			"w": 1.0,
+			"x": 4.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "5",
+			"legend": "5",
+			"w": 1.0,
+			"x": 5.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "6",
+			"legend": "6",
+			"w": 1.0,
+			"x": 6.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "7",
+			"legend": "7",
+			"w": 1.0,
+			"x": 7.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "8",
+			"legend": "8",
+			"w": 1.0,
+			"x": 8.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "9",
+			"legend": "9",
+			"w": 1.0,
+			"x": 9.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "0",
+			"legend": "0",
+			"w": 1.0,
+			"x": 10.0,
+			"y": 1.35
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Minus",
+			"legend": "-",
+			"w": 1.0,
+			"x": 11.0,
+			"y": 1.35
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Equal",
+			"legend": "=",
+			"w": 1.0,
+			"x": 12.0,
+			"y": 1.35
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Backspace",
+			"legend": "Backspace",
+			"w": 2.0,
+			"x": 13.0,
+			"y": 1.35
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Tab",
+			"legend": "Tab",
+			"w": 1.5,
+			"x": 0.0,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "Q",
+			"legend": "Q",
+			"w": 1.0,
+			"x": 1.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "W",
+			"legend": "W",
+			"w": 1.0,
+			"x": 2.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "E",
+			"legend": "E",
+			"w": 1.0,
+			"x": 3.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "R",
+			"legend": "R",
+			"w": 1.0,
+			"x": 4.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "T",
+			"legend": "T",
+			"w": 1.0,
+			"x": 5.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "Y",
+			"legend": "Y",
+			"w": 1.0,
+			"x": 6.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "U",
+			"legend": "U",
+			"w": 1.0,
+			"x": 7.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "I",
+			"legend": "I",
+			"w": 1.0,
+			"x": 8.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "O",
+			"legend": "O",
+			"w": 1.0,
+			"x": 9.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "P",
+			"legend": "P",
+			"w": 1.0,
+			"x": 10.5,
+			"y": 2.4
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "BracketLeft",
+			"legend": "[",
+			"w": 1.0,
+			"x": 11.5,
+			"y": 2.4
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "BracketRight",
+			"legend": "]",
+			"w": 1.0,
+			"x": 12.5,
+			"y": 2.4
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Backslash",
+			"legend": "\\",
+			"w": 1.5,
+			"x": 13.5,
+			"y": 2.4
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Caps",
+			"legend": "Caps",
+			"w": 1.75,
+			"x": 0.0,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "A",
+			"legend": "A",
+			"w": 1.0,
+			"x": 1.75,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "S",
+			"legend": "S",
+			"w": 1.0,
+			"x": 2.75,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "D",
+			"legend": "D",
+			"w": 1.0,
+			"x": 3.75,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "F",
+			"legend": "F",
+			"w": 1.0,
+			"x": 4.75,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "G",
+			"legend": "G",
+			"w": 1.0,
+			"x": 5.75,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "H",
+			"legend": "H",
+			"w": 1.0,
+			"x": 6.75,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "J",
+			"legend": "J",
+			"w": 1.0,
+			"x": 7.75,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "K",
+			"legend": "K",
+			"w": 1.0,
+			"x": 8.75,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "L",
+			"legend": "L",
+			"w": 1.0,
+			"x": 9.75,
+			"y": 3.45
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Semicolon",
+			"legend": ";",
+			"w": 1.0,
+			"x": 10.75,
+			"y": 3.45
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Quote",
+			"legend": "'",
+			"w": 1.0,
+			"x": 11.75,
+			"y": 3.45
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Enter",
+			"legend": "Enter",
+			"w": 2.25,
+			"x": 12.75,
+			"y": 3.45
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "LeftShift",
+			"legend": "Shift",
+			"w": 2.25,
+			"x": 0.0,
+			"y": 4.5
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "Z",
+			"legend": "Z",
+			"w": 1.0,
+			"x": 2.25,
+			"y": 4.5
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "X",
+			"legend": "X",
+			"w": 1.0,
+			"x": 3.25,
+			"y": 4.5
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "C",
+			"legend": "C",
+			"w": 1.0,
+			"x": 4.25,
+			"y": 4.5
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "V",
+			"legend": "V",
+			"w": 1.0,
+			"x": 5.25,
+			"y": 4.5
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "B",
+			"legend": "B",
+			"w": 1.0,
+			"x": 6.25,
+			"y": 4.5
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "N",
+			"legend": "N",
+			"w": 1.0,
+			"x": 7.25,
+			"y": 4.5
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "M",
+			"legend": "M",
+			"w": 1.0,
+			"x": 8.25,
+			"y": 4.5
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Comma",
+			"legend": ",",
+			"w": 1.0,
+			"x": 9.25,
+			"y": 4.5
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Period",
+			"legend": ".",
+			"w": 1.0,
+			"x": 10.25,
+			"y": 4.5
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Slash",
+			"legend": "/",
+			"w": 1.0,
+			"x": 11.25,
+			"y": 4.5
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "RightShift",
+			"legend": "Shift",
+			"w": 2.75,
+			"x": 12.25,
+			"y": 4.5
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "LeftCtrl",
+			"legend": "Ctrl",
+			"w": 1.25,
+			"x": 0.0,
+			"y": 5.55
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "LeftWin",
+			"legend": "Win",
+			"w": 1.25,
+			"x": 1.25,
+			"y": 5.55
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "LeftAlt",
+			"legend": "Alt",
+			"w": 1.25,
+			"x": 2.5,
+			"y": 5.55
+		},
+		{
+			"group": "spacebar",
+			"h": 1.0,
+			"id": "Space",
+			"legend": "Space",
+			"w": 6.25,
+			"x": 3.75,
+			"y": 5.55
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "RightAlt",
+			"legend": "Alt",
+			"w": 1.25,
+			"x": 10.0,
+			"y": 5.55
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Fn",
+			"legend": "Fn",
+			"w": 1.25,
+			"x": 11.25,
+			"y": 5.55
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Menu",
+			"legend": "Menu",
+			"w": 1.25,
+			"x": 12.5,
+			"y": 5.55
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "RightCtrl",
+			"legend": "Ctrl",
+			"w": 1.25,
+			"x": 13.75,
+			"y": 5.55
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "Ins",
+			"legend": "Ins",
+			"w": 1.0,
+			"x": 15.05,
+			"y": 1.35
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "Home",
+			"legend": "Home",
+			"w": 1.0,
+			"x": 16.1,
+			"y": 1.35
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "PgUp",
+			"legend": "PgUp",
+			"w": 1.0,
+			"x": 17.15,
+			"y": 1.35
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "Del",
+			"legend": "Del",
+			"w": 1.0,
+			"x": 15.05,
+			"y": 2.4
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "End",
+			"legend": "End",
+			"w": 1.0,
+			"x": 16.1,
+			"y": 2.4
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "PgDn",
+			"legend": "PgDn",
+			"w": 1.0,
+			"x": 17.15,
+			"y": 2.4
+		},
+		{
+			"group": "arrows",
+			"h": 1.0,
+			"id": "ArrowUp",
+			"legend": "↑",
+			"w": 1.0,
+			"x": 16.1,
+			"y": 5.55
+		},
+		{
+			"group": "arrows",
+			"h": 1.0,
+			"id": "ArrowLeft",
+			"legend": "←",
+			"w": 1.0,
+			"x": 15.05,
+			"y": 6.6
+		},
+		{
+			"group": "arrows",
+			"h": 1.0,
+			"id": "ArrowDown",
+			"legend": "↓",
+			"w": 1.0,
+			"x": 16.1,
+			"y": 6.6
+		},
+		{
+			"group": "arrows",
+			"h": 1.0,
+			"id": "ArrowRight",
+			"legend": "→",
+			"w": 1.0,
+			"x": 17.15,
+			"y": 6.6
+		},
+		{
+			"group": "numpad",
+			"h": 1.0,
+			"id": "NumLock",
+			"legend": "Num",
+			"w": 1.0,
+			"x": 18.25,
+			"y": 1.35
+		},
+		{
+			"group": "numpad",
+			"h": 1.0,
+			"id": "NumSlash",
+			"legend": "/",
+			"w": 1.0,
+			"x": 19.25,
+			"y": 1.35
+		},
+		{
+			"group": "numpad",
+			"h": 1.0,
+			"id": "NumStar",
+			"legend": "*",
+			"w": 1.0,
+			"x": 20.25,
+			"y": 1.35
+		},
+		{
+			"group": "numpad",
+			"h": 1.0,
+			"id": "NumMinus",
+			"legend": "-",
+			"w": 1.0,
+			"x": 21.25,
+			"y": 1.35
+		},
+		{
+			"group": "numpad",
+			"h": 1.0,
+			"id": "Num7",
+			"legend": "7",
+			"w": 1.0,
+			"x": 18.25,
+			"y": 2.4
+		},
+		{
+			"group": "numpad",
+			"h": 1.0,
+			"id": "Num8",
+			"legend": "8",
+			"w": 1.0,
+			"x": 19.25,
+			"y": 2.4
+		},
+		{
+			"group": "numpad",
+			"h": 1.0,
+			"id": "Num9",
+			"legend": "9",
+			"w": 1.0,
+			"x": 20.25,
+			"y": 2.4
+		},
+		{
+			"group": "numpad",
+			"h": 2.05,
+			"id": "NumPlus",
+			"legend": "+",
+			"w": 1.0,
+			"x": 21.25,
+			"y": 2.4
+		},
+		{
+			"group": "numpad",
+			"h": 1.0,
+			"id": "Num4",
+			"legend": "4",
+			"w": 1.0,
+			"x": 18.25,
+			"y": 3.45
+		},
+		{
+			"group": "numpad",
+			"h": 1.0,
+			"id": "Num5",
+			"legend": "5",
+			"w": 1.0,
+			"x": 19.25,
+			"y": 3.45
+		},
+		{
+			"group": "numpad",
+			"h": 1.0,
+			"id": "Num6",
+			"legend": "6",
+			"w": 1.0,
+			"x": 20.25,
+			"y": 3.45
+		},
+		{
+			"group": "numpad",
+			"h": 1.0,
+			"id": "Num1",
+			"legend": "1",
+			"w": 1.0,
+			"x": 18.25,
+			"y": 4.5
+		},
+		{
+			"group": "numpad",
+			"h": 1.0,
+			"id": "Num2",
+			"legend": "2",
+			"w": 1.0,
+			"x": 19.25,
+			"y": 4.5
+		},
+		{
+			"group": "numpad",
+			"h": 1.0,
+			"id": "Num3",
+			"legend": "3",
+			"w": 1.0,
+			"x": 20.25,
+			"y": 4.5
+		},
+		{
+			"group": "numpad",
+			"h": 2.05,
+			"id": "NumEnter",
+			"legend": "Enter",
+			"w": 1.0,
+			"x": 21.25,
+			"y": 4.5
+		},
+		{
+			"group": "numpad",
+			"h": 1.0,
+			"id": "Num0",
+			"legend": "0",
+			"w": 2.0,
+			"x": 18.25,
+			"y": 5.55
+		},
+		{
+			"group": "numpad",
+			"h": 1.0,
+			"id": "NumDot",
+			"legend": ".",
+			"w": 1.0,
+			"x": 20.25,
+			"y": 5.55
+		}
+	],
+	"layout_60": [
+		{
+			"group": "esc",
+			"h": 1.0,
+			"id": "Esc",
+			"legend": "Esc",
+			"w": 1.0,
+			"x": 0.0,
+			"y": 0.0
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "1",
+			"legend": "1",
+			"w": 1.0,
+			"x": 1.0,
+			"y": 0.0
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "2",
+			"legend": "2",
+			"w": 1.0,
+			"x": 2.0,
+			"y": 0.0
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "3",
+			"legend": "3",
+			"w": 1.0,
+			"x": 3.0,
+			"y": 0.0
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "4",
+			"legend": "4",
+			"w": 1.0,
+			"x": 4.0,
+			"y": 0.0
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "5",
+			"legend": "5",
+			"w": 1.0,
+			"x": 5.0,
+			"y": 0.0
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "6",
+			"legend": "6",
+			"w": 1.0,
+			"x": 6.0,
+			"y": 0.0
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "7",
+			"legend": "7",
+			"w": 1.0,
+			"x": 7.0,
+			"y": 0.0
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "8",
+			"legend": "8",
+			"w": 1.0,
+			"x": 8.0,
+			"y": 0.0
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "9",
+			"legend": "9",
+			"w": 1.0,
+			"x": 9.0,
+			"y": 0.0
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "0",
+			"legend": "0",
+			"w": 1.0,
+			"x": 10.0,
+			"y": 0.0
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Minus",
+			"legend": "-",
+			"w": 1.0,
+			"x": 11.0,
+			"y": 0.0
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Equal",
+			"legend": "=",
+			"w": 1.0,
+			"x": 12.0,
+			"y": 0.0
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Backspace",
+			"legend": "Backspace",
+			"w": 2.0,
+			"x": 13.0,
+			"y": 0.0
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Tab",
+			"legend": "Tab",
+			"w": 1.5,
+			"x": 0.0,
+			"y": 1.05
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "Q",
+			"legend": "Q",
+			"w": 1.0,
+			"x": 1.5,
+			"y": 1.05
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "W",
+			"legend": "W",
+			"w": 1.0,
+			"x": 2.5,
+			"y": 1.05
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "E",
+			"legend": "E",
+			"w": 1.0,
+			"x": 3.5,
+			"y": 1.05
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "R",
+			"legend": "R",
+			"w": 1.0,
+			"x": 4.5,
+			"y": 1.05
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "T",
+			"legend": "T",
+			"w": 1.0,
+			"x": 5.5,
+			"y": 1.05
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "Y",
+			"legend": "Y",
+			"w": 1.0,
+			"x": 6.5,
+			"y": 1.05
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "U",
+			"legend": "U",
+			"w": 1.0,
+			"x": 7.5,
+			"y": 1.05
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "I",
+			"legend": "I",
+			"w": 1.0,
+			"x": 8.5,
+			"y": 1.05
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "O",
+			"legend": "O",
+			"w": 1.0,
+			"x": 9.5,
+			"y": 1.05
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "P",
+			"legend": "P",
+			"w": 1.0,
+			"x": 10.5,
+			"y": 1.05
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "BracketLeft",
+			"legend": "[",
+			"w": 1.0,
+			"x": 11.5,
+			"y": 1.05
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "BracketRight",
+			"legend": "]",
+			"w": 1.0,
+			"x": 12.5,
+			"y": 1.05
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Backslash",
+			"legend": "\\",
+			"w": 1.5,
+			"x": 13.5,
+			"y": 1.05
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Caps",
+			"legend": "Caps",
+			"w": 1.75,
+			"x": 0.0,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "A",
+			"legend": "A",
+			"w": 1.0,
+			"x": 1.75,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "S",
+			"legend": "S",
+			"w": 1.0,
+			"x": 2.75,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "D",
+			"legend": "D",
+			"w": 1.0,
+			"x": 3.75,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "F",
+			"legend": "F",
+			"w": 1.0,
+			"x": 4.75,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "G",
+			"legend": "G",
+			"w": 1.0,
+			"x": 5.75,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "H",
+			"legend": "H",
+			"w": 1.0,
+			"x": 6.75,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "J",
+			"legend": "J",
+			"w": 1.0,
+			"x": 7.75,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "K",
+			"legend": "K",
+			"w": 1.0,
+			"x": 8.75,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "L",
+			"legend": "L",
+			"w": 1.0,
+			"x": 9.75,
+			"y": 2.1
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Semicolon",
+			"legend": ";",
+			"w": 1.0,
+			"x": 10.75,
+			"y": 2.1
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Quote",
+			"legend": "'",
+			"w": 1.0,
+			"x": 11.75,
+			"y": 2.1
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Enter",
+			"legend": "Enter",
+			"w": 2.25,
+			"x": 12.75,
+			"y": 2.1
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "LeftShift",
+			"legend": "Shift",
+			"w": 2.25,
+			"x": 0.0,
+			"y": 3.15
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "Z",
+			"legend": "Z",
+			"w": 1.0,
+			"x": 2.25,
+			"y": 3.15
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "X",
+			"legend": "X",
+			"w": 1.0,
+			"x": 3.25,
+			"y": 3.15
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "C",
+			"legend": "C",
+			"w": 1.0,
+			"x": 4.25,
+			"y": 3.15
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "V",
+			"legend": "V",
+			"w": 1.0,
+			"x": 5.25,
+			"y": 3.15
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "B",
+			"legend": "B",
+			"w": 1.0,
+			"x": 6.25,
+			"y": 3.15
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "N",
+			"legend": "N",
+			"w": 1.0,
+			"x": 7.25,
+			"y": 3.15
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "M",
+			"legend": "M",
+			"w": 1.0,
+			"x": 8.25,
+			"y": 3.15
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Comma",
+			"legend": ",",
+			"w": 1.0,
+			"x": 9.25,
+			"y": 3.15
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Period",
+			"legend": ".",
+			"w": 1.0,
+			"x": 10.25,
+			"y": 3.15
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Slash",
+			"legend": "/",
+			"w": 1.0,
+			"x": 11.25,
+			"y": 3.15
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "RightShift",
+			"legend": "Shift",
+			"w": 2.75,
+			"x": 12.25,
+			"y": 3.15
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "LeftCtrl",
+			"legend": "Ctrl",
+			"w": 1.25,
+			"x": 0.0,
+			"y": 4.2
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "LeftWin",
+			"legend": "Win",
+			"w": 1.25,
+			"x": 1.25,
+			"y": 4.2
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "LeftAlt",
+			"legend": "Alt",
+			"w": 1.25,
+			"x": 2.5,
+			"y": 4.2
+		},
+		{
+			"group": "spacebar",
+			"h": 1.0,
+			"id": "Space",
+			"legend": "Space",
+			"w": 6.25,
+			"x": 3.75,
+			"y": 4.2
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "RightAlt",
+			"legend": "Alt",
+			"w": 1.25,
+			"x": 10.0,
+			"y": 4.2
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Fn",
+			"legend": "Fn",
+			"w": 1.25,
+			"x": 11.25,
+			"y": 4.2
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Menu",
+			"legend": "Menu",
+			"w": 1.25,
+			"x": 12.5,
+			"y": 4.2
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "RightCtrl",
+			"legend": "Ctrl",
+			"w": 1.25,
+			"x": 13.75,
+			"y": 4.2
+		},
+		{
+			"group": "arrows",
+			"h": 1.0,
+			"id": "ArrowUp",
+			"legend": "↑",
+			"w": 1.0,
+			"x": 13.55,
+			"y": 5.25
+		},
+		{
+			"group": "arrows",
+			"h": 1.0,
+			"id": "ArrowLeft",
+			"legend": "←",
+			"w": 1.0,
+			"x": 12.5,
+			"y": 6.3
+		},
+		{
+			"group": "arrows",
+			"h": 1.0,
+			"id": "ArrowDown",
+			"legend": "↓",
+			"w": 1.0,
+			"x": 13.55,
+			"y": 6.3
+		},
+		{
+			"group": "arrows",
+			"h": 1.0,
+			"id": "ArrowRight",
+			"legend": "→",
+			"w": 1.0,
+			"x": 14.6,
+			"y": 6.3
+		}
+	],
+	"layout_75": [
+		{
+			"group": "esc",
+			"h": 1.0,
+			"id": "Esc",
+			"legend": "Esc",
+			"w": 1.0,
+			"x": 0.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F1",
+			"legend": "F1",
+			"w": 1.0,
+			"x": 1.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F2",
+			"legend": "F2",
+			"w": 1.0,
+			"x": 2.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F3",
+			"legend": "F3",
+			"w": 1.0,
+			"x": 3.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F4",
+			"legend": "F4",
+			"w": 1.0,
+			"x": 4.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F5",
+			"legend": "F5",
+			"w": 1.0,
+			"x": 5.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F6",
+			"legend": "F6",
+			"w": 1.0,
+			"x": 6.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F7",
+			"legend": "F7",
+			"w": 1.0,
+			"x": 7.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F8",
+			"legend": "F8",
+			"w": 1.0,
+			"x": 8.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F9",
+			"legend": "F9",
+			"w": 1.0,
+			"x": 9.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F10",
+			"legend": "F10",
+			"w": 1.0,
+			"x": 10.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F11",
+			"legend": "F11",
+			"w": 1.0,
+			"x": 11.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F12",
+			"legend": "F12",
+			"w": 1.0,
+			"x": 12.0,
+			"y": 0.0
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "Del",
+			"legend": "Del",
+			"w": 1.0,
+			"x": 13.0,
+			"y": 0.0
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Backquote",
+			"legend": "·",
+			"w": 1.0,
+			"x": 0.0,
+			"y": 1.05
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "1",
+			"legend": "1",
+			"w": 1.0,
+			"x": 1.0,
+			"y": 1.05
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "2",
+			"legend": "2",
+			"w": 1.0,
+			"x": 2.0,
+			"y": 1.05
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "3",
+			"legend": "3",
+			"w": 1.0,
+			"x": 3.0,
+			"y": 1.05
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "4",
+			"legend": "4",
+			"w": 1.0,
+			"x": 4.0,
+			"y": 1.05
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "5",
+			"legend": "5",
+			"w": 1.0,
+			"x": 5.0,
+			"y": 1.05
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "6",
+			"legend": "6",
+			"w": 1.0,
+			"x": 6.0,
+			"y": 1.05
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "7",
+			"legend": "7",
+			"w": 1.0,
+			"x": 7.0,
+			"y": 1.05
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "8",
+			"legend": "8",
+			"w": 1.0,
+			"x": 8.0,
+			"y": 1.05
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "9",
+			"legend": "9",
+			"w": 1.0,
+			"x": 9.0,
+			"y": 1.05
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "0",
+			"legend": "0",
+			"w": 1.0,
+			"x": 10.0,
+			"y": 1.05
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Minus",
+			"legend": "-",
+			"w": 1.0,
+			"x": 11.0,
+			"y": 1.05
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Equal",
+			"legend": "=",
+			"w": 1.0,
+			"x": 12.0,
+			"y": 1.05
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Backspace",
+			"legend": "Backspace",
+			"w": 2.0,
+			"x": 13.0,
+			"y": 1.05
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Tab",
+			"legend": "Tab",
+			"w": 1.5,
+			"x": 0.0,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "Q",
+			"legend": "Q",
+			"w": 1.0,
+			"x": 1.5,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "W",
+			"legend": "W",
+			"w": 1.0,
+			"x": 2.5,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "E",
+			"legend": "E",
+			"w": 1.0,
+			"x": 3.5,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "R",
+			"legend": "R",
+			"w": 1.0,
+			"x": 4.5,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "T",
+			"legend": "T",
+			"w": 1.0,
+			"x": 5.5,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "Y",
+			"legend": "Y",
+			"w": 1.0,
+			"x": 6.5,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "U",
+			"legend": "U",
+			"w": 1.0,
+			"x": 7.5,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "I",
+			"legend": "I",
+			"w": 1.0,
+			"x": 8.5,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "O",
+			"legend": "O",
+			"w": 1.0,
+			"x": 9.5,
+			"y": 2.1
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "P",
+			"legend": "P",
+			"w": 1.0,
+			"x": 10.5,
+			"y": 2.1
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "BracketLeft",
+			"legend": "[",
+			"w": 1.0,
+			"x": 11.5,
+			"y": 2.1
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "BracketRight",
+			"legend": "]",
+			"w": 1.0,
+			"x": 12.5,
+			"y": 2.1
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Backslash",
+			"legend": "\\",
+			"w": 1.5,
+			"x": 13.5,
+			"y": 2.1
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Caps",
+			"legend": "Caps",
+			"w": 1.75,
+			"x": 0.0,
+			"y": 3.15
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "A",
+			"legend": "A",
+			"w": 1.0,
+			"x": 1.75,
+			"y": 3.15
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "S",
+			"legend": "S",
+			"w": 1.0,
+			"x": 2.75,
+			"y": 3.15
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "D",
+			"legend": "D",
+			"w": 1.0,
+			"x": 3.75,
+			"y": 3.15
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "F",
+			"legend": "F",
+			"w": 1.0,
+			"x": 4.75,
+			"y": 3.15
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "G",
+			"legend": "G",
+			"w": 1.0,
+			"x": 5.75,
+			"y": 3.15
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "H",
+			"legend": "H",
+			"w": 1.0,
+			"x": 6.75,
+			"y": 3.15
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "J",
+			"legend": "J",
+			"w": 1.0,
+			"x": 7.75,
+			"y": 3.15
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "K",
+			"legend": "K",
+			"w": 1.0,
+			"x": 8.75,
+			"y": 3.15
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "L",
+			"legend": "L",
+			"w": 1.0,
+			"x": 9.75,
+			"y": 3.15
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Semicolon",
+			"legend": ";",
+			"w": 1.0,
+			"x": 10.75,
+			"y": 3.15
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Quote",
+			"legend": "'",
+			"w": 1.0,
+			"x": 11.75,
+			"y": 3.15
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Enter",
+			"legend": "Enter",
+			"w": 2.25,
+			"x": 12.75,
+			"y": 3.15
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "LeftShift",
+			"legend": "Shift",
+			"w": 2.25,
+			"x": 0.0,
+			"y": 4.2
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "Z",
+			"legend": "Z",
+			"w": 1.0,
+			"x": 2.25,
+			"y": 4.2
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "X",
+			"legend": "X",
+			"w": 1.0,
+			"x": 3.25,
+			"y": 4.2
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "C",
+			"legend": "C",
+			"w": 1.0,
+			"x": 4.25,
+			"y": 4.2
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "V",
+			"legend": "V",
+			"w": 1.0,
+			"x": 5.25,
+			"y": 4.2
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "B",
+			"legend": "B",
+			"w": 1.0,
+			"x": 6.25,
+			"y": 4.2
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "N",
+			"legend": "N",
+			"w": 1.0,
+			"x": 7.25,
+			"y": 4.2
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "M",
+			"legend": "M",
+			"w": 1.0,
+			"x": 8.25,
+			"y": 4.2
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Comma",
+			"legend": ",",
+			"w": 1.0,
+			"x": 9.25,
+			"y": 4.2
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Period",
+			"legend": ".",
+			"w": 1.0,
+			"x": 10.25,
+			"y": 4.2
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Slash",
+			"legend": "/",
+			"w": 1.0,
+			"x": 11.25,
+			"y": 4.2
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "RightShift",
+			"legend": "Shift",
+			"w": 2.75,
+			"x": 12.25,
+			"y": 4.2
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "LeftCtrl",
+			"legend": "Ctrl",
+			"w": 1.25,
+			"x": 0.0,
+			"y": 5.25
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "LeftWin",
+			"legend": "Win",
+			"w": 1.25,
+			"x": 1.25,
+			"y": 5.25
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "LeftAlt",
+			"legend": "Alt",
+			"w": 1.25,
+			"x": 2.5,
+			"y": 5.25
+		},
+		{
+			"group": "spacebar",
+			"h": 1.0,
+			"id": "Space",
+			"legend": "Space",
+			"w": 6.25,
+			"x": 3.75,
+			"y": 5.25
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "RightAlt",
+			"legend": "Alt",
+			"w": 1.25,
+			"x": 10.0,
+			"y": 5.25
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Fn",
+			"legend": "Fn",
+			"w": 1.25,
+			"x": 11.25,
+			"y": 5.25
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Menu",
+			"legend": "Menu",
+			"w": 1.25,
+			"x": 12.5,
+			"y": 5.25
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "RightCtrl",
+			"legend": "Ctrl",
+			"w": 1.25,
+			"x": 13.75,
+			"y": 5.25
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "Home",
+			"legend": "Home",
+			"w": 1.0,
+			"x": 15.25,
+			"y": 1.05
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "PgUp",
+			"legend": "PgUp",
+			"w": 1.0,
+			"x": 15.25,
+			"y": 2.1
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "PgDn",
+			"legend": "PgDn",
+			"w": 1.0,
+			"x": 15.25,
+			"y": 3.15
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "End",
+			"legend": "End",
+			"w": 1.0,
+			"x": 15.25,
+			"y": 4.2
+		},
+		{
+			"group": "arrows",
+			"h": 1.0,
+			"id": "ArrowUp",
+			"legend": "↑",
+			"w": 1.0,
+			"x": 15.25,
+			"y": 5.25
+		},
+		{
+			"group": "arrows",
+			"h": 1.0,
+			"id": "ArrowLeft",
+			"legend": "←",
+			"w": 1.0,
+			"x": 14.2,
+			"y": 6.3
+		},
+		{
+			"group": "arrows",
+			"h": 1.0,
+			"id": "ArrowDown",
+			"legend": "↓",
+			"w": 1.0,
+			"x": 15.25,
+			"y": 6.3
+		},
+		{
+			"group": "arrows",
+			"h": 1.0,
+			"id": "ArrowRight",
+			"legend": "→",
+			"w": 1.0,
+			"x": 16.3,
+			"y": 6.3
+		}
+	],
+	"tkl_87": [
+		{
+			"group": "esc",
+			"h": 1.0,
+			"id": "Esc",
+			"legend": "Esc",
+			"w": 1.0,
+			"x": 0.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F1",
+			"legend": "F1",
+			"w": 1.0,
+			"x": 1.5,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F2",
+			"legend": "F2",
+			"w": 1.0,
+			"x": 2.5,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F3",
+			"legend": "F3",
+			"w": 1.0,
+			"x": 3.5,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F4",
+			"legend": "F4",
+			"w": 1.0,
+			"x": 4.5,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F5",
+			"legend": "F5",
+			"w": 1.0,
+			"x": 6.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F6",
+			"legend": "F6",
+			"w": 1.0,
+			"x": 7.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F7",
+			"legend": "F7",
+			"w": 1.0,
+			"x": 8.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F8",
+			"legend": "F8",
+			"w": 1.0,
+			"x": 9.0,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F9",
+			"legend": "F9",
+			"w": 1.0,
+			"x": 10.5,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F10",
+			"legend": "F10",
+			"w": 1.0,
+			"x": 11.5,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F11",
+			"legend": "F11",
+			"w": 1.0,
+			"x": 12.5,
+			"y": 0.0
+		},
+		{
+			"group": "function_keys",
+			"h": 1.0,
+			"id": "F12",
+			"legend": "F12",
+			"w": 1.0,
+			"x": 13.5,
+			"y": 0.0
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "Prt",
+			"legend": "Prt",
+			"w": 1.0,
+			"x": 16.25,
+			"y": 0.0
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "Scr",
+			"legend": "Scr",
+			"w": 1.0,
+			"x": 17.3,
+			"y": 0.0
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "Pause",
+			"legend": "Pause",
+			"w": 1.0,
+			"x": 18.35,
+			"y": 0.0
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Backquote",
+			"legend": "·",
+			"w": 1.0,
+			"x": 0.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "1",
+			"legend": "1",
+			"w": 1.0,
+			"x": 1.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "2",
+			"legend": "2",
+			"w": 1.0,
+			"x": 2.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "3",
+			"legend": "3",
+			"w": 1.0,
+			"x": 3.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "4",
+			"legend": "4",
+			"w": 1.0,
+			"x": 4.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "5",
+			"legend": "5",
+			"w": 1.0,
+			"x": 5.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "6",
+			"legend": "6",
+			"w": 1.0,
+			"x": 6.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "7",
+			"legend": "7",
+			"w": 1.0,
+			"x": 7.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "8",
+			"legend": "8",
+			"w": 1.0,
+			"x": 8.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "9",
+			"legend": "9",
+			"w": 1.0,
+			"x": 9.0,
+			"y": 1.35
+		},
+		{
+			"group": "numbers",
+			"h": 1.0,
+			"id": "0",
+			"legend": "0",
+			"w": 1.0,
+			"x": 10.0,
+			"y": 1.35
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Minus",
+			"legend": "-",
+			"w": 1.0,
+			"x": 11.0,
+			"y": 1.35
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Equal",
+			"legend": "=",
+			"w": 1.0,
+			"x": 12.0,
+			"y": 1.35
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Backspace",
+			"legend": "Backspace",
+			"w": 2.0,
+			"x": 13.0,
+			"y": 1.35
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Tab",
+			"legend": "Tab",
+			"w": 1.5,
+			"x": 0.0,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "Q",
+			"legend": "Q",
+			"w": 1.0,
+			"x": 1.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "W",
+			"legend": "W",
+			"w": 1.0,
+			"x": 2.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "E",
+			"legend": "E",
+			"w": 1.0,
+			"x": 3.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "R",
+			"legend": "R",
+			"w": 1.0,
+			"x": 4.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "T",
+			"legend": "T",
+			"w": 1.0,
+			"x": 5.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "Y",
+			"legend": "Y",
+			"w": 1.0,
+			"x": 6.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "U",
+			"legend": "U",
+			"w": 1.0,
+			"x": 7.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "I",
+			"legend": "I",
+			"w": 1.0,
+			"x": 8.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "O",
+			"legend": "O",
+			"w": 1.0,
+			"x": 9.5,
+			"y": 2.4
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "P",
+			"legend": "P",
+			"w": 1.0,
+			"x": 10.5,
+			"y": 2.4
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "BracketLeft",
+			"legend": "[",
+			"w": 1.0,
+			"x": 11.5,
+			"y": 2.4
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "BracketRight",
+			"legend": "]",
+			"w": 1.0,
+			"x": 12.5,
+			"y": 2.4
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Backslash",
+			"legend": "\\",
+			"w": 1.5,
+			"x": 13.5,
+			"y": 2.4
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Caps",
+			"legend": "Caps",
+			"w": 1.75,
+			"x": 0.0,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "A",
+			"legend": "A",
+			"w": 1.0,
+			"x": 1.75,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "S",
+			"legend": "S",
+			"w": 1.0,
+			"x": 2.75,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "D",
+			"legend": "D",
+			"w": 1.0,
+			"x": 3.75,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "F",
+			"legend": "F",
+			"w": 1.0,
+			"x": 4.75,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "G",
+			"legend": "G",
+			"w": 1.0,
+			"x": 5.75,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "H",
+			"legend": "H",
+			"w": 1.0,
+			"x": 6.75,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "J",
+			"legend": "J",
+			"w": 1.0,
+			"x": 7.75,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "K",
+			"legend": "K",
+			"w": 1.0,
+			"x": 8.75,
+			"y": 3.45
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "L",
+			"legend": "L",
+			"w": 1.0,
+			"x": 9.75,
+			"y": 3.45
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Semicolon",
+			"legend": ";",
+			"w": 1.0,
+			"x": 10.75,
+			"y": 3.45
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Quote",
+			"legend": "'",
+			"w": 1.0,
+			"x": 11.75,
+			"y": 3.45
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Enter",
+			"legend": "Enter",
+			"w": 2.25,
+			"x": 12.75,
+			"y": 3.45
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "LeftShift",
+			"legend": "Shift",
+			"w": 2.25,
+			"x": 0.0,
+			"y": 4.5
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "Z",
+			"legend": "Z",
+			"w": 1.0,
+			"x": 2.25,
+			"y": 4.5
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "X",
+			"legend": "X",
+			"w": 1.0,
+			"x": 3.25,
+			"y": 4.5
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "C",
+			"legend": "C",
+			"w": 1.0,
+			"x": 4.25,
+			"y": 4.5
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "V",
+			"legend": "V",
+			"w": 1.0,
+			"x": 5.25,
+			"y": 4.5
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "B",
+			"legend": "B",
+			"w": 1.0,
+			"x": 6.25,
+			"y": 4.5
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "N",
+			"legend": "N",
+			"w": 1.0,
+			"x": 7.25,
+			"y": 4.5
+		},
+		{
+			"group": "letters",
+			"h": 1.0,
+			"id": "M",
+			"legend": "M",
+			"w": 1.0,
+			"x": 8.25,
+			"y": 4.5
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Comma",
+			"legend": ",",
+			"w": 1.0,
+			"x": 9.25,
+			"y": 4.5
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Period",
+			"legend": ".",
+			"w": 1.0,
+			"x": 10.25,
+			"y": 4.5
+		},
+		{
+			"group": "other",
+			"h": 1.0,
+			"id": "Slash",
+			"legend": "/",
+			"w": 1.0,
+			"x": 11.25,
+			"y": 4.5
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "RightShift",
+			"legend": "Shift",
+			"w": 2.75,
+			"x": 12.25,
+			"y": 4.5
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "LeftCtrl",
+			"legend": "Ctrl",
+			"w": 1.25,
+			"x": 0.0,
+			"y": 5.55
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "LeftWin",
+			"legend": "Win",
+			"w": 1.25,
+			"x": 1.25,
+			"y": 5.55
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "LeftAlt",
+			"legend": "Alt",
+			"w": 1.25,
+			"x": 2.5,
+			"y": 5.55
+		},
+		{
+			"group": "spacebar",
+			"h": 1.0,
+			"id": "Space",
+			"legend": "Space",
+			"w": 6.25,
+			"x": 3.75,
+			"y": 5.55
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "RightAlt",
+			"legend": "Alt",
+			"w": 1.25,
+			"x": 10.0,
+			"y": 5.55
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Fn",
+			"legend": "Fn",
+			"w": 1.25,
+			"x": 11.25,
+			"y": 5.55
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "Menu",
+			"legend": "Menu",
+			"w": 1.25,
+			"x": 12.5,
+			"y": 5.55
+		},
+		{
+			"group": "modifiers",
+			"h": 1.0,
+			"id": "RightCtrl",
+			"legend": "Ctrl",
+			"w": 1.25,
+			"x": 13.75,
+			"y": 5.55
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "Ins",
+			"legend": "Ins",
+			"w": 1.0,
+			"x": 16.25,
+			"y": 1.35
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "Home",
+			"legend": "Home",
+			"w": 1.0,
+			"x": 17.3,
+			"y": 1.35
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "PgUp",
+			"legend": "PgUp",
+			"w": 1.0,
+			"x": 18.35,
+			"y": 1.35
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "Del",
+			"legend": "Del",
+			"w": 1.0,
+			"x": 16.25,
+			"y": 2.4
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "End",
+			"legend": "End",
+			"w": 1.0,
+			"x": 17.3,
+			"y": 2.4
+		},
+		{
+			"group": "navigation",
+			"h": 1.0,
+			"id": "PgDn",
+			"legend": "PgDn",
+			"w": 1.0,
+			"x": 18.35,
+			"y": 2.4
+		},
+		{
+			"group": "arrows",
+			"h": 1.0,
+			"id": "ArrowUp",
+			"legend": "↑",
+			"w": 1.0,
+			"x": 17.3,
+			"y": 5.55
+		},
+		{
+			"group": "arrows",
+			"h": 1.0,
+			"id": "ArrowLeft",
+			"legend": "←",
+			"w": 1.0,
+			"x": 16.25,
+			"y": 6.6
+		},
+		{
+			"group": "arrows",
+			"h": 1.0,
+			"id": "ArrowDown",
+			"legend": "↓",
+			"w": 1.0,
+			"x": 17.3,
+			"y": 6.6
+		},
+		{
+			"group": "arrows",
+			"h": 1.0,
+			"id": "ArrowRight",
+			"legend": "→",
+			"w": 1.0,
+			"x": 18.35,
+			"y": 6.6
+		}
+	]
+}

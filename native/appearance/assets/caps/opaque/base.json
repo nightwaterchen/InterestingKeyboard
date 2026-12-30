@@ -1,0 +1,7 @@
+{
+  "unit_px": 128,
+  "nine_slice": [0, 0, 0, 0],
+  "corner_radius": { "ratio": 0.16, "min": 6.0, "max": 18.0 },
+  "legend_safe_insets": [2.0, 2.0, 2.0, 2.0],
+  "tint": "multiply"
+}

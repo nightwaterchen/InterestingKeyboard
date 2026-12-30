@@ -1,0 +1,282 @@
+[
+  {
+    "id":"reef", "references":"97", "title":"薄荷试管", "hint":"青绿透光，暖白框键", "font_model":"gf_sharetechmono",
+    "palette":[
+      {"material":"ice","color":"#199C96","text_color":"#B6FFDE"},
+      {"material":"ice","color":"#91E4CA","text_color":"#09443F"},
+      {"material":"ice","color":"#E6E2CB","text_color":"#336257"}
+    ],
+    "rules":{"all":0,"modifiers":2,"function_keys":1,"navigation":2,"esc":1,"spacebar":1,"arrows":1}
+  },
+  {
+    "id":"formula", "references":"98", "title":"化学方格", "hint":"炭灰字母区，荧绿标记", "font_model":"gf_jetbrainsmono",
+    "palette":[
+      {"material":"opaque","color":"#E5E7E4","text_color":"#2A5241"},
+      {"material":"opaque","color":"#46454B","text_color":"#87D287"},
+      {"material":"opaque","color":"#15813A","text_color":"#F6FFE6"},
+      {"material":"opaque","color":"#AFADBA","text_color":"#3D674F"}
+    ],
+    "rules":{"all":0,"letters":1,"numbers":3,"other":1,"function_keys":1,"arrows":2,"esc":2,"Enter":2,"F5":3,"F6":3,"F7":3,"F8":3}
+  },
+  {
+    "id":"ink", "references":"99", "title":"漫画原稿", "hint":"墨黑分栏，红蓝撞色", "font_model":"gf_lacquer",
+    "palette":[
+      {"material":"opaque","color":"#F8F4E9","text_color":"#26232A"},
+      {"material":"opaque","color":"#38343D","text_color":"#F9F2EC"},
+      {"material":"opaque","color":"#AF2B3C","text_color":"#FFECDB"},
+      {"material":"opaque","color":"#39589A","text_color":"#E0F4F8"},
+      {"material":"opaque","color":"#D69245","text_color":"#2C201E"}
+    ],
+    "rules":{"all":0,"modifiers":1,"F5":1,"F6":1,"F7":1,"F8":1,"Enter":2,"esc":2,"Backspace":2,"RightShift":2,"arrows":3,"LeftAlt":4}
+  },
+  {
+    "id":"orbit", "references":"100,101", "title":"星际航线", "hint":"靛蓝分行，月白导航键", "font_model":"gf_orbitron",
+    "palette":[
+      {"material":"opaque","color":"#101931","text_color":"#DBE7FF"},
+      {"material":"opaque","color":"#263872","text_color":"#C6DFEE"},
+      {"material":"opaque","color":"#3A5590","text_color":"#F2FAFF"},
+      {"material":"opaque","color":"#E2EDFF","text_color":"#152A51"}
+    ],
+    "rules":{"all":0,"A":1,"S":1,"D":1,"F":1,"G":1,"H":1,"J":1,"K":1,"L":1,"Z":2,"X":2,"C":2,"V":2,"B":2,"N":2,"M":2,"F5":2,"F6":2,"F7":2,"F8":2,"modifiers":3,"navigation":3,"arrows":3,"esc":3,"numpad":1,"Enter":1}
+  },
+  {
+    "id":"carbon", "references":"102", "title":"碳纤机库", "hint":"黑白相间，红色指示键", "font_model":"gf_chakrapetch",
+    "palette":[
+      {"material":"opaque","color":"#27262B","text_color":"#E7E6DF"},
+      {"material":"opaque","color":"#EEEAE3","text_color":"#32303B"},
+      {"material":"opaque","color":"#8B1529","text_color":"#FFFFFF"}
+    ],
+    "rules":{"all":0,"numbers":1,"modifiers":1,"arrows":1,"esc":2,"F5":1,"F6":1,"F7":1,"F8":1,"navigation":1}
+  },
+  {
+    "id":"flare", "references":"103,104", "title":"橙色警报", "hint":"橙黑字母区，白色控制键", "font_model":"gf_oxanium",
+    "palette":[
+      {"material":"opaque","color":"#26272B","text_color":"#FD7936"},
+      {"material":"opaque","color":"#EFE9E1","text_color":"#313339"},
+      {"material":"opaque","color":"#F06521","text_color":"#FFF8DF"}
+    ],
+    "rules":{"all":0,"function_keys":1,"modifiers":1,"esc":2,"F5":2,"F6":2,"F7":2,"F8":2,"Enter":2,"Tab":2,"RightShift":2,"arrows":2,"spacebar":2,"numpad":2}
+  },
+  {
+    "id":"orange", "references":"105", "title":"橘子汽水", "hint":"橙色水晶，乳白字标", "font_model":"gf_fredoka",
+    "palette":[
+      {"material":"ice","color":"#FF8507","text_color":"#FFFFFF"},
+      {"material":"ice","color":"#FFA620","text_color":"#FFF9DF"},
+      {"material":"ice","color":"#F56606","text_color":"#FFFFFF"}
+    ],
+    "rules":{"all":0,"modifiers":1,"numbers":1,"arrows":2,"esc":2,"spacebar":2}
+  },
+  {
+    "id":"film", "references":"106", "title":"银盐胶片", "hint":"烟灰透壳，暗红点缀", "font_model":"gf_ibmplexmono",
+    "palette":[
+      {"material":"frosted","color":"#505258","text_color":"#F5F0E9"},
+      {"material":"frosted","color":"#373940","text_color":"#FAF8F4"},
+      {"material":"frosted","color":"#282B31","text_color":"#FC5942"},
+      {"material":"frosted","color":"#555860","text_color":"#EDB555"}
+    ],
+    "rules":{"all":0,"modifiers":1,"function_keys":1,"esc":2,"arrows":2,"Enter":3,"spacebar":1}
+  },
+  {
+    "id":"landing", "references":"107", "title":"着陆灯", "hint":"米白外圈，深灰字母区", "font_model":"gf_blackopsone",
+    "palette":[
+      {"material":"opaque","color":"#303135","text_color":"#FFAE69"},
+      {"material":"opaque","color":"#F5F0E6","text_color":"#23252A"},
+      {"material":"opaque","color":"#E9E4D9","text_color":"#F58232"}
+    ],
+    "rules":{"all":0,"modifiers":1,"function_keys":2,"arrows":1,"navigation":1,"numpad":1,"esc":2,"spacebar":1}
+  },
+  {
+    "id":"waste", "references":"108,109", "title":"夜行废墟", "hint":"黑灰分区，紫绿信号键", "font_model":"gf_rajdhani",
+    "palette":[
+      {"material":"metal","color":"#383A40","text_color":"#EEF1E8"},
+      {"material":"metal","color":"#22242C","text_color":"#BDBBC7"},
+      {"material":"metal","color":"#453754","text_color":"#F1B0FF"},
+      {"material":"metal","color":"#253F38","text_color":"#6DF7AA"},
+      {"material":"metal","color":"#342F31","text_color":"#FFE695"}
+    ],
+    "rules":{"all":0,"modifiers":1,"function_keys":1,"Backspace":2,"Tab":2,"Enter":3,"arrows":3,"esc":4,"spacebar":4}
+  },
+  {
+    "id":"terminal", "references":"110", "title":"绿屏终端", "hint":"暖灰键群，绿蓝橙红方向键", "font_model":"gf_spacemono",
+    "palette":[
+      {"material":"opaque","color":"#DAD9CD","text_color":"#116B58"},
+      {"material":"opaque","color":"#202A3A","text_color":"#82EAC4"},
+      {"material":"opaque","color":"#15775A","text_color":"#FFEEC5"},
+      {"material":"opaque","color":"#E7A525","text_color":"#283343"},
+      {"material":"opaque","color":"#278BB4","text_color":"#FFFFFF"},
+      {"material":"opaque","color":"#D54130","text_color":"#FFFFFF"}
+    ],
+    "rules":{"all":0,"A":1,"S":1,"D":1,"F":1,"G":1,"H":1,"J":1,"K":1,"L":1,"F1":1,"F2":1,"F3":1,"F4":1,"Enter":2,"LeftShift":2,"esc":2,"ArrowLeft":2,"ArrowUp":3,"ArrowDown":4,"ArrowRight":5}
+  },
+  {
+    "id":"forge", "references":"111", "title":"熔炉", "hint":"炭黑与橘黄，米白大键", "font_model":"gf_audiowide",
+    "palette":[
+      {"material":"opaque","color":"#222226","text_color":"#FFB647"},
+      {"material":"opaque","color":"#F4F0E6","text_color":"#2F2B24"},
+      {"material":"opaque","color":"#F49A25","text_color":"#3C2823"}
+    ],
+    "rules":{"all":0,"numbers":1,"function_keys":1,"F5":2,"F6":2,"F7":2,"F8":2,"modifiers":1,"Enter":2,"esc":2,"arrows":2,"spacebar":1}
+  },
+  {
+    "id":"cinnabar", "references":"112,113", "title":"朱砂印", "hint":"纸白字区，栗色边键", "font_model":"gf_yuseimagic",
+    "palette":[
+      {"material":"opaque","color":"#E9DECB","text_color":"#4E2929"},
+      {"material":"opaque","color":"#352B2C","text_color":"#E6D9BC"},
+      {"material":"opaque","color":"#872E32","text_color":"#F9D196"}
+    ],
+    "rules":{"all":0,"modifiers":1,"function_keys":1,"F5":0,"F6":0,"F7":0,"F8":0,"navigation":1,"esc":2,"Enter":2,"spacebar":2,"arrows":2}
+  },
+  {
+    "id":"beacon", "references":"114", "title":"信标", "hint":"白色主区，深色外圈和红色航标", "font_model":"gf_michroma",
+    "palette":[
+      {"material":"opaque","color":"#E9E9E6","text_color":"#2C3033"},
+      {"material":"opaque","color":"#28282A","text_color":"#ECE9DE"},
+      {"material":"opaque","color":"#AF2C30","text_color":"#FFFFFF"},
+      {"material":"opaque","color":"#353239","text_color":"#FF4C4C"}
+    ],
+    "rules":{"all":0,"modifiers":1,"navigation":1,"numpad":1,"esc":2,"Enter":2,"F5":3,"F6":3,"F7":3,"F8":3,"arrows":2,"spacebar":0}
+  },
+  {
+    "id":"gold", "references":"115", "title":"赤金夜游", "hint":"玄黑金字，朱红空格与方向键", "font_model":"gf_almendrasc",
+    "palette":[
+      {"material":"opaque","color":"#242226","text_color":"#EFC849"},
+      {"material":"opaque","color":"#382723","text_color":"#DE493E"},
+      {"material":"opaque","color":"#992F2B","text_color":"#FFDE6B"}
+    ],
+    "rules":{"all":0,"modifiers":1,"arrows":2,"spacebar":2,"esc":2,"Enter":2,"LeftShift":2,"Tab":2}
+  },
+  {
+    "id":"aurora", "references":"116", "title":"极光连线", "hint":"蓝紫键区，青绿回车", "font_model":"gf_rubikiso",
+    "palette":[
+      {"material":"opaque","color":"#211F38","text_color":"#B597F5"},
+      {"material":"opaque","color":"#E8EBEF","text_color":"#253552"},
+      {"material":"opaque","color":"#2F5273","text_color":"#7AF2F8"},
+      {"material":"opaque","color":"#147E83","text_color":"#AAFFE8"}
+    ],
+    "rules":{"all":0,"numbers":1,"modifiers":1,"function_keys":1,"F1":0,"F2":0,"F3":0,"F4":0,"F9":0,"F10":0,"F11":0,"F12":0,"arrows":2,"Enter":3,"Backspace":2,"spacebar":0}
+  },
+  {
+    "id":"sweets", "references":"117", "title":"软糖纸", "hint":"奶油底色，桃红和薄荷点缀", "font_model":"gf_lilitaone",
+    "palette":[
+      {"material":"opaque","color":"#F6EFDB","text_color":"#A54A68"},
+      {"material":"opaque","color":"#D8788C","text_color":"#FFF4E2"},
+      {"material":"opaque","color":"#AF354E","text_color":"#FFE2C4"},
+      {"material":"opaque","color":"#47ABB0","text_color":"#FFF9DB"},
+      {"material":"opaque","color":"#F9C584","text_color":"#6B314F"}
+    ],
+    "rules":{"all":0,"modifiers":1,"spacebar":4,"esc":2,"Enter":3,"Backspace":1,"arrows":2,"F5":1,"F6":1,"F7":1,"F8":1,"Q":3,"A":3,"Z":3,"E":2,"D":2,"C":2,"T":1,"G":1,"B":1}
+  },
+  {
+    "id":"neon", "references":"118", "title":"霓虹点阵", "hint":"紫黑键身，薄荷像素字", "font_model":"gf_silkscreen",
+    "palette":[
+      {"material":"opaque","color":"#2A1638","text_color":"#80FFD2"},
+      {"material":"opaque","color":"#402142","text_color":"#F68BDB"},
+      {"material":"opaque","color":"#732869","text_color":"#99FCDB"}
+    ],
+    "rules":{"all":0,"modifiers":1,"navigation":1,"spacebar":1,"esc":2,"arrows":2}
+  },
+  {
+    "id":"glacier", "references":"119", "title":"冰川电台", "hint":"蓝绿半透，同色深字", "font_model":"gf_pixelifysans",
+    "palette":[
+      {"material":"frosted","color":"#8FB6B6","text_color":"#214755"},
+      {"material":"frosted","color":"#A0CACA","text_color":"#354259"},
+      {"material":"frosted","color":"#668D93","text_color":"#1A384B"}
+    ],
+    "rules":{"all":0,"modifiers":1,"function_keys":2,"arrows":2,"spacebar":1}
+  },
+  {
+    "id":"pop", "references":"120", "title":"撞色唱片", "hint":"紫底亮字，荧黄与糖果红", "font_model":"gf_bungee",
+    "palette":[
+      {"material":"opaque","color":"#4E2858","text_color":"#F3E957"},
+      {"material":"opaque","color":"#483566","text_color":"#81F4FF"},
+      {"material":"opaque","color":"#C82751","text_color":"#FFFF7B"},
+      {"material":"opaque","color":"#FFE650","text_color":"#59215A"}
+    ],
+    "rules":{"all":0,"Q":1,"E":1,"T":1,"U":1,"O":1,"A":1,"D":1,"G":1,"J":1,"L":1,"Z":1,"C":1,"B":1,"M":1,"arrows":3,"Enter":2,"esc":3,"F5":2,"F6":2,"F7":2,"F8":2,"spacebar":3,"LeftAlt":2,"RightAlt":2}
+  },
+  {
+    "id":"indigo", "references":"121", "title":"夜蛇", "hint":"暗色金属，蓝紫侧键", "font_model":"gf_cinzeldecorative",
+    "palette":[
+      {"material":"metal","color":"#282831","text_color":"#829ACB"},
+      {"material":"metal","color":"#22232B","text_color":"#ACB1CA"},
+      {"material":"metal","color":"#344160","text_color":"#CCE4FD"},
+      {"material":"metal","color":"#573D68","text_color":"#D5B5E0"}
+    ],
+    "rules":{"all":0,"function_keys":1,"modifiers":1,"arrows":2,"Enter":2,"esc":2,"navigation":3}
+  },
+  {
+    "id":"arcade", "references":"122", "title":"红白游戏厅", "hint":"米杏主键，复古红与金棕", "font_model":"gf_pressstart2p",
+    "palette":[
+      {"material":"opaque","color":"#F2E8D0","text_color":"#62432D"},
+      {"material":"opaque","color":"#8E3030","text_color":"#FFF4DA"},
+      {"material":"opaque","color":"#B9956B","text_color":"#53311F"}
+    ],
+    "rules":{"all":0,"modifiers":1,"function_keys":2,"F5":0,"F6":0,"F7":0,"F8":0,"arrows":1,"esc":1,"Enter":1,"numpad":0,"spacebar":0}
+  },
+  {
+    "id":"slate", "references":"123", "title":"午夜蓝", "hint":"深灰磨砂，海军蓝与黄铜", "font_model":"gf_spacegrotesk",
+    "palette":[
+      {"material":"frosted","color":"#44444A","text_color":"#EAE8ED"},
+      {"material":"frosted","color":"#374E7B","text_color":"#D3E5FF"},
+      {"material":"frosted","color":"#8C7A60","text_color":"#FFF7E2"}
+    ],
+    "rules":{"all":0,"esc":1,"Enter":1,"RightShift":1,"LeftAlt":2,"RightAlt":2,"arrows":2,"spacebar":0}
+  },
+  {
+    "id":"jade", "references":"124,125", "title":"翡翠珍珠", "hint":"祖母绿透壳，象牙白主键", "font_model":"gf_playfairdisplay",
+    "palette":[
+      {"material":"opaque","color":"#EFE7CE","text_color":"#836633"},
+      {"material":"ice","color":"#06604C","text_color":"#FDD577"},
+      {"material":"ice","color":"#429574","text_color":"#FFEBB6"}
+    ],
+    "rules":{"all":0,"numbers":1,"modifiers":1,"function_keys":1,"navigation":2,"esc":2,"spacebar":0,"arrows":1,"numpad":2}
+  },
+  {
+    "id":"candy", "references":"126,127", "title":"彩虹糖豆", "hint":"粉彩水晶，按行渐变的糖果色", "font_model":"gf_comfortaa",
+    "palette":[
+      {"material":"ice","color":"#E9F2FC","text_color":"#39589F"},
+      {"material":"ice","color":"#F5BFC0","text_color":"#9D3847"},
+      {"material":"ice","color":"#FAE29E","text_color":"#8B4919"},
+      {"material":"ice","color":"#B9E693","text_color":"#346238"},
+      {"material":"ice","color":"#DEC9FF","text_color":"#6E3D8D"},
+      {"material":"ice","color":"#A5DAF8","text_color":"#21578C"}
+    ],
+    "rules":{"all":0,"esc":5,"F1":1,"F2":1,"F3":1,"F4":1,"F5":2,"F6":2,"F7":2,"F8":2,"F9":3,"F10":3,"F11":3,"F12":3,"numbers":4,"modifiers":5,"arrows":4,"A":0,"S":0,"D":0,"F":0,"G":0,"H":0,"J":0,"K":0,"L":0,"Z":1,"X":1,"C":1,"V":1,"B":1,"N":1,"M":1,"Enter":3,"spacebar":2,"numpad":3}
+  },
+  {
+    "id":"dusk", "references":"128", "title":"粉紫暮色", "hint":"黑紫底，樱粉高光与梦幻蓝", "font_model":"gf_rubikglitch",
+    "palette":[
+      {"material":"opaque","color":"#271A3E","text_color":"#FCB0EA"},
+      {"material":"opaque","color":"#67357A","text_color":"#FFCDF3"},
+      {"material":"opaque","color":"#DF83BB","text_color":"#411B63"},
+      {"material":"opaque","color":"#789BE6","text_color":"#24123F"}
+    ],
+    "rules":{"all":0,"function_keys":1,"F5":2,"F6":2,"F7":2,"F8":2,"modifiers":1,"esc":3,"Backspace":2,"Enter":2,"RightShift":2,"arrows":3,"navigation":2,"spacebar":2}
+  },
+  {
+    "id":"diagonal", "references":"130", "title":"斜穿黑白", "hint":"暖灰键阵中的斜向炭黑色带", "font_model":"gf_manrope",
+    "palette":[
+      {"material":"opaque","color":"#C7C4B6","text_color":"#262728"},
+      {"material":"opaque","color":"#2A2B2B","text_color":"#F2F2EC"}
+    ],
+    "rules":{"all":0,"F5":1,"F6":1,"F7":1,"F8":1,"5":1,"6":1,"7":1,"R":1,"T":1,"Y":1,"S":1,"D":1,"F":1,"Z":1,"X":1,"C":1,"LeftAlt":1}
+  },
+  {
+    "id":"sakura", "references":"133,134,135", "title":"樱色冰晶", "hint":"清透外壳，樱红字与暖橙标记", "font_model":"gf_nunito",
+    "palette":[
+      {"material":"ice","color":"#F4F6FF","text_color":"#B63354"},
+      {"material":"ice","color":"#FDE5EE","text_color":"#BB3146"},
+      {"material":"ice","color":"#F5E4BB","text_color":"#9A4620"}
+    ],
+    "rules":{"all":0,"modifiers":1,"esc":1,"Enter":2,"ArrowUp":2,"spacebar":0}
+  },
+  {
+    "id":"glass", "references":"136", "title":"无色玻璃", "hint":"无色水晶，黑色窄体刻字", "font_model":"gf_sharetechmono",
+    "palette":[
+      {"material":"ice","color":"#F3FBFF","text_color":"#192631"},
+      {"material":"ice","color":"#D9F1FF","text_color":"#1A354D"},
+      {"material":"ice","color":"#D5F5FA","text_color":"#AD5D14"}
+    ],
+    "rules":{"all":0,"modifiers":1,"esc":2,"Enter":2}
+  }
+]

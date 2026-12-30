@@ -1,0 +1,9 @@
+[package]
+name = "keycap-physics-comparison"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+keycap-physics = { path = "../.." }
+rapier2d = "=0.36.1"

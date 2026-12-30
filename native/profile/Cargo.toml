@@ -1,0 +1,13 @@
+[package]
+name = "keycap-profile"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[features]
+portable = []
+
+[dependencies]
+serde_json = "1"
+fastrand = "2"
+keycap-spec = { path = "../spec" }

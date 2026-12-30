@@ -1,0 +1,13 @@
+{
+  "opaque": {"density": 1.0, "restitution": 0.12, "friction": 0.4, "softness": 0.0},
+  "frosted": {"density": 1.0, "restitution": 0.12, "friction": 0.4, "softness": 0.0},
+  "ice": {"density": 1.0, "restitution": 0.12, "friction": 0.4, "softness": 0.0},
+  "metal": {"density": 1.0, "restitution": 0.12, "friction": 0.4, "softness": 0.0},
+  "ceramic": {"density": 1.0, "restitution": 0.12, "friction": 0.4, "softness": 0.0},
+  "wood": {"density": 1.0, "restitution": 0.12, "friction": 0.4, "softness": 0.0},
+  "special": {"density": 1.0, "restitution": 0.12, "friction": 0.4, "softness": 0.0},
+  "special_jelly": {"density": 1.0, "restitution": 0.82, "friction": 0.48, "softness": 0.94},
+  "special_yarn": {"density": 0.38, "restitution": 0.0, "friction": 0.88, "softness": 0.97},
+  "special_lace": {"density": 0.12, "restitution": 0.02, "friction": 0.75, "softness": 1.0},
+  "icon": {"density": 1.0, "restitution": 0.12, "friction": 0.4, "softness": 0.0}
+}

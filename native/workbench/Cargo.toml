@@ -1,0 +1,45 @@
+[package]
+name = "keycap-workbench"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = ["ui"]
+ui = ["dep:rfd", "dep:raw-window-handle", "dep:keycap-appearance", "dep:windows-sys", "dep:windows"]
+
+[[bin]]
+name = "keycap-workbench"
+path = "src/main.rs"
+required-features = ["ui"]
+
+[dependencies]
+keycap-spec = { path = "../spec" }
+keycap-physics = { path = "../physics" }
+fastrand = "2"
+keycap-appearance = { path = "../appearance", optional = true }
+keycap-profile = { path = "../profile" }
+serde_json = "1"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "bmp"] }
+raw-window-handle = { optional = true, version = "0.6" }
+rfd = { optional = true, version = "0.17", default-features = false }
+
+[target.'cfg(windows)'.dependencies]
+windows = { optional = true, version = "0.62.2", default-features = false, features = [
+    "Win32_Foundation", "Win32_System_Com", "Win32_System_Ole",
+    "Win32_System_TaskScheduler", "Win32_System_Variant",
+] }
+windows-sys = { optional = true, version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Gdi",
+    "Win32_Graphics_GdiPlus",
+    "Win32_System_DataExchange",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Memory",
+    "Win32_Security",
+    "Win32_System_Threading",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Input_Ime",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+] }

@@ -1,0 +1,63 @@
+[
+  ["01-default", "A", 74, 74, null],
+  ["02-opaque", "Esc", 64, 64, {
+    "material": "opaque", "color": "#b8794a", "text_color": "#381a14a0"
+  }],
+  ["03-frosted-2u", "Back", 148, 74, {
+    "material": "frosted", "color": "#acda", "text_color": "#25324ccc", "text_opacity": null
+  }],
+  ["04-custom-crystal", "Q", 74, 74, {
+    "material": "custom", "base_material": "ice", "body_tint": "#6af",
+    "body_alpha": 0.34, "edge_alpha": 0.8, "fog_amount": 0.4, "highlight_amount": 0.72
+  }],
+  ["05-visual-crystal", "R", 85, 74, {
+    "material": "ceramic", "visual_material": "transparent_crystal",
+    "color": "#df9193a3", "body_tint": "#98e5b1", "tint_strength": 0.85
+  }],
+  ["06-metal-tall", "+", 74, 148, {
+    "material": "metal", "color": "#a6bccb",
+    "stamps": [{"mark": "M", "x": 53, "y": 114, "source_h": 148, "color": "#bf654d", "rotation": -0.22}],
+    "text_layers": [{"text": "+", "x": 12, "y": 22, "source_h": 148, "font_size": 31, "rotation": 0.21}],
+    "arrange_marks": [{"text": "Fn", "x": 30, "y": 61, "source_h": 148, "font_size": 20, "color": "#f5d7ca"}],
+    "type_marks": [{"text": "7", "x": 50, "y": 48, "source_h": 148, "font_size": 27, "opacity": 0.6}]
+  }],
+  ["07-unique-hollow", "J", 92, 74, {
+    "material": "wood", "color": "#8b653c", "font_mode": "unique", "font_text": " Hi ",
+    "font_effect": "hollow", "font_size": 35, "font_source_w": 80,
+    "font_source_h": 65, "font_x": 42, "font_y": 30, "text_color": "#342217",
+    "text_layers": [{"text": "stale", "font_size": 60}]
+  }],
+  ["08-edge-pattern", "S", 96, 74, {
+    "material": "special", "special_type": "jelly", "color": "#c1e0a1",
+    "stamps": [{"stamp_type": "pattern_image", "edge_path": "pattern.png", "image_path": "missing.png",
+      "display_w": 60, "display_h": 46, "color": "#21482d", "opacity": 0.72, "rotation": 0.32}],
+    "text_layers": [{"text": "Go", "x": 30, "y": 32, "font_size": 21, "color": "#fbecac"}]
+  }],
+  ["09-original-pattern", "W", 74, 74, {
+    "material": "ice", "blank": true,
+    "stamps": [{"image_path": "pattern.png", "original_path": "user://pattern.png",
+      "source_mode": "original", "source_w": 80, "source_h": 80, "x": 45, "y": 37,
+      "display_w": 64, "display_h": 47, "color": "#102030", "opacity": 0.58, "rotation": -0.22}]
+  }],
+  ["10-crystal-space", "Space", 450, 72, {
+    "material": "ice", "blank": true, "color": "#70b7d9"
+  }],
+  ["11-flat", "A", 74, 74, {
+    "profile": "flat", "color": "#c6cbd0"
+  }],
+  ["12-standard-space", "Space", 463, 74, {
+    "profile": "standard"
+  }],
+  ["13-membrane-tall", "+", 74, 148, {
+    "profile": "membrane", "color": "#34393d"
+  }],
+  ["14-flat-crystal", "Fn", 148, 74, {
+    "profile": "flat", "material": "ice", "color": "#96c5dc"
+  }],
+  ["15-standard-tiny", "A", 34, 34, {
+    "material": "opaque", "color": "#f6f4ec", "text_color": "#28343b"
+  }],
+  ["16-flat-tiny", "A", 30, 30, {
+    "profile": "flat"
+  }]
+]

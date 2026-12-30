@@ -1,0 +1,27 @@
+[package]
+name = "keycap-overlay"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+keycap-workbench = { path = "../workbench" }
+keycap-physics = { path = "../physics" }
+keycap-spec = { path = "../spec" }
+keycap-appearance = { path = "../appearance" }
+keycap-profile = { path = "../profile" }
+serde_json = "1"
+fastrand = "2"
+windows = { version = "0.62.2", default-features = false, features = [
+    "Data_Text", "Gaming_Input", "Foundation_Collections", "Win32_Foundation", "Win32_Graphics_Direct2D",
+    "Win32_Graphics_Direct2D_Common", "Win32_Graphics_Direct3D", "Win32_Graphics_Direct3D11",
+    "Win32_Graphics_DirectComposition", "Win32_Graphics_Dxgi", "Win32_Graphics_Dxgi_Common",
+    "Win32_System_WinRT",
+] }
+windows-numerics = { version = "0.3.1", default-features = false }
+windows-sys = { version = "0.61.2", features = [
+    "Win32_Foundation", "Win32_Graphics_Dwm", "Win32_Graphics_Gdi", "Win32_Graphics_GdiPlus",
+    "Win32_Security", "Win32_Storage_FileSystem", "Win32_System_LibraryLoader",
+    "Win32_System_Threading", "Win32_UI_HiDpi",
+    "Win32_Devices_DeviceAndDriverInstallation", "Win32_Devices_Properties",
+    "Win32_UI_Input", "Win32_Devices_HumanInterfaceDevice", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging",
+] }

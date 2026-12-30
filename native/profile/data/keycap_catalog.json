@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "materials": [
+	{"id": "opaque", "title": "不透明", "hint": "普通实体键帽：适合纯色、双色、图案。"},
+	{"id": "frosted", "title": "磨砂半透", "hint": "半透占位：后续接磨砂材质/发光。"},
+	{"id": "ice", "title": "透明", "hint": "透明塑料材质：支持染色、边缘高光和轻微内部折射。"},
+	{"id": "metal", "title": "金属", "hint": "金属占位：后续接拉丝、高光、重量感。"},
+	{"id": "ceramic", "title": "石", "hint": "石质占位：后续接雕刻、纹理和釉面。"},
+	{"id": "wood", "title": "木", "hint": "木质占位：后续接木纹方向和粗糙度。"},
+	{"id": "special", "title": "特殊", "hint": "特殊占位：果冻、毛线、蕾丝，后续接专属材质效果。"},
+	{"id": "icon", "title": "图标", "hint": "图标占位：适合符号、徽章和方向标记。"},
+	{"id": "custom", "title": "自定义", "hint": "单颗键帽的独立自定义结果：从配列拖到工作台后生成，每一颗都独立保存。"}
+],
+  "blank_styles": [
+	{"id": "blank_opaque", "material": "opaque", "title": "空白实体", "color": "#d8d2c8", "text_color": "#1b1b1b", "blank": true, "font": "未印刷"},
+	{"id": "blank_frosted", "material": "frosted", "title": "空白磨砂", "color": "#c9d0d2", "text_color": "#202020", "blank": true, "font": "未印刷"},
+	{"id": "blank_ice", "material": "ice", "visual_material": "transparent_crystal", "title": "空白透明", "color": "#eaf6ff", "text_color": "#17222a", "blank": true, "font": "未印刷", "body_alpha": 0.20, "edge_alpha": 0.76, "fog_amount": 0.14, "highlight_amount": 0.62, "tint_strength": 0.20},
+	{"id": "blank_metal", "material": "metal", "title": "空白金属", "color": "#aeb7bf", "text_color": "#101010", "blank": true, "font": "未印刷"},
+	{"id": "blank_ceramic", "material": "ceramic", "title": "空白石", "color": "#eee9dc", "text_color": "#1a1a1a", "blank": true, "font": "未印刷"},
+	{"id": "blank_wood", "material": "wood", "title": "空白木坯", "color": "#b88e5a", "text_color": "#201408", "blank": true, "font": "未印刷"},
+	{"id": "blank_special", "material": "special", "title": "空白特殊", "color": "#e2c4d7", "text_color": "#28121f", "blank": true, "font": "未印刷"},
+	{"id": "blank_icon", "material": "icon", "title": "空白图标", "color": "#d9e2ef", "text_color": "#122033", "blank": true, "font": "未印刷"}
+],
+  "styles": [
+	{"id": "opaque_white", "material": "opaque", "title": "纯白实体", "color": "#e8e2d6", "text_color": "#1b1b1b"},
+	{"id": "opaque_black", "material": "opaque", "title": "纯黑实体", "color": "#22242b", "text_color": "#f0f0f0"},
+	{"id": "opaque_gray", "material": "opaque", "title": "办公灰白", "color": "#9da3a7", "text_color": "#111111"},
+	{"id": "opaque_red", "material": "opaque", "title": "警示红", "color": "#9f3a35", "text_color": "#ffffff"},
+
+	{"id": "frosted_milk", "material": "frosted", "title": "奶白磨砂", "color": "#d7d2c8", "text_color": "#202020"},
+	{"id": "frosted_smoke", "material": "frosted", "title": "烟灰磨砂", "color": "#56606a", "text_color": "#ffffff"},
+	{"id": "frosted_blue", "material": "frosted", "title": "雾蓝磨砂", "color": "#668da1", "text_color": "#ffffff"},
+
+	{"id": "ice_clear", "material": "ice", "visual_material": "transparent_crystal", "title": "清透透明", "color": "#eaf6ff", "text_color": "#17222a", "font": "Glass Mono", "body_alpha": 0.18, "edge_alpha": 0.78, "fog_amount": 0.10, "highlight_amount": 0.68, "tint_strength": 0.16},
+	{"id": "ice_blue", "material": "ice", "visual_material": "transparent_crystal", "title": "冰蓝透明", "color": "#70b7d9", "text_color": "#042737", "font": "Glass Mono", "body_alpha": 0.24, "edge_alpha": 0.76, "fog_amount": 0.16, "highlight_amount": 0.64, "tint_strength": 0.42},
+	{"id": "ice_amber", "material": "ice", "visual_material": "transparent_crystal", "title": "琥珀透明", "color": "#d49a42", "text_color": "#2a1700", "font": "Glass Mono", "body_alpha": 0.27, "edge_alpha": 0.72, "fog_amount": 0.18, "highlight_amount": 0.58, "tint_strength": 0.50},
+	{"id": "ice_purple", "material": "ice", "visual_material": "transparent_crystal", "title": "冰紫透明", "color": "#a783cf", "text_color": "#180426", "font": "Glass Mono", "body_alpha": 0.25, "edge_alpha": 0.74, "fog_amount": 0.18, "highlight_amount": 0.60, "tint_strength": 0.46},
+
+	{"id": "metal_titanium", "material": "metal", "title": "黑钛金属", "color": "#343a40", "text_color": "#f2f2f2"},
+	{"id": "metal_silver", "material": "metal", "title": "银色金属", "color": "#b8c1c9", "text_color": "#101010"},
+	{"id": "metal_brass", "material": "metal", "title": "黄铜金属", "color": "#b9853e", "text_color": "#1b1205"},
+
+	{"id": "ceramic_white", "material": "ceramic", "title": "白石", "color": "#f1eee4", "text_color": "#1a1a1a"},
+	{"id": "ceramic_jade", "material": "ceramic", "title": "青石", "color": "#8fb6a1", "text_color": "#102018"},
+	{"id": "ceramic_ink", "material": "ceramic", "title": "黑石", "color": "#2a2a30", "text_color": "#f2f2f2"},
+
+	{"id": "wood_walnut", "material": "wood", "title": "胡桃木", "color": "#795039", "text_color": "#fff2d8"},
+	{"id": "wood_bamboo", "material": "wood", "title": "竹纹", "color": "#c2aa69", "text_color": "#1f1708"},
+	{"id": "wood_dark", "material": "wood", "title": "深色木", "color": "#4a2d22", "text_color": "#fff3df"},
+
+	{"id": "special_jelly", "material": "special", "title": "果冻", "color": "#e78fc2", "text_color": "#2a0618"},
+	{"id": "special_yarn", "material": "special", "title": "毛线", "color": "#c8b6a6", "text_color": "#21170f"},
+	{"id": "special_lace", "material": "special", "title": "蕾丝", "color": "#f2e9df", "text_color": "#231917"},
+
+	{"id": "icon_star", "material": "icon", "title": "星标", "color": "#f0c84b", "text_color": "#2a1d00", "font": "Icon"},
+	{"id": "icon_arrow", "material": "icon", "title": "方向", "color": "#61a7e8", "text_color": "#071b2f", "font": "Icon"},
+	{"id": "icon_badge", "material": "icon", "title": "徽章", "color": "#8fd18a", "text_color": "#08220a", "font": "Icon"}
+],
+  "presets": [
+	{
+		"id": "office_basic",
+		"title": "办公基础",
+		"hint": "实体灰白 + 黑色大键，适合先验证批量替换。",
+		"rules": {
+			"all": "opaque_white",
+			"numbers": "opaque_gray",
+			"function_keys": "opaque_gray",
+			"modifiers": "opaque_black",
+			"navigation": "frosted_smoke",
+			"arrows": "frosted_smoke",
+			"numpad": "opaque_gray"
+		}
+	},
+	{
+		"id": "amber_terminal",
+		"title": "琥珀终端",
+		"hint": "琥珀透明主键 + 黑钛功能键 + 木质空格。",
+		"rules": {
+			"all": "ice_amber",
+			"function_keys": "metal_titanium",
+			"modifiers": "metal_titanium",
+			"navigation": "frosted_smoke",
+			"arrows": "ice_blue",
+			"spacebar": "wood_walnut",
+			"esc": "opaque_red"
+		}
+	},
+	{
+		"id": "industrial_blocks",
+		"title": "工业分区",
+		"hint": "金属分区，用来测试不同键区规则。",
+		"rules": {
+			"all": "metal_silver",
+			"letters": "metal_silver",
+			"numbers": "metal_brass",
+			"function_keys": "metal_titanium",
+			"modifiers": "opaque_black",
+			"arrows": "opaque_red",
+			"numpad": "metal_brass",
+			"spacebar": "wood_dark"
+		}
+	},
+	{
+		"id": "minimal_clear",
+		"title": "极简透明",
+		"hint": "统一透明键帽，Esc 做小强调，用来验证第一款真实材质。",
+		"rules": {
+			"all": "ice_clear",
+			"modifiers": "ice_blue",
+			"spacebar": "ice_clear",
+			"esc": "ice_amber"
+		}
+	}
+]
+}
