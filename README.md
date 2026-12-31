@@ -2,7 +2,7 @@
 
 > 把你的按键操作实时变成从桌宠头顶弹出的 3D 键帽，在桌面上翻滚、碰撞——既可以桌面娱乐，也方便在直播或录屏时展示按键和快捷键。
 
-![更有趣的键盘演示：键帽说话与飞落](docs/keycap-demo.gif)
+<a href="docs/keycap-demo.gif?raw=true"><picture><source type="image/webp" srcset="docs/keycap-demo.webp"><img src="docs/keycap-demo.gif" alt="更有趣的键盘演示：键帽说话与飞落" width="800"></picture></a>
 
 桌宠拖到屏幕边上会抓住边沿，我特别喜欢这个桌宠「说话」时的小创意，你可以亲自体验一下，也可以自己把它接入 AI 模型里。
 
